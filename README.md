@@ -81,7 +81,7 @@ The model was evaluated using standard machine learning metrics such as:
 
 Clone the repository:
 
-git clone https://github.com/mel-108/your-repository-name.git
+git clone https://github.com/mel-108/Customer-satisfaction-prediction-system.git
 
 Install the required packages:
 pip install -r requirements.txt
@@ -96,7 +96,7 @@ python app.py
 - Advanced feature engineering
 - Cloud deployment
 - Real-time customer feedback integration
-- Explainable AI (SHAP/LIME)
+- Explainable AI (SHA
 - Performance monitoring dashboard
 
 ## Skills Demonstrated
